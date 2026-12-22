@@ -62,3 +62,4 @@ Adopt one habit from day one: assign the mod wheel to wavetable position on ever
 Waldorf Nave is a trademark of its respective owner. This page is an independent write-up and is not affiliated with or endorsed by the vendor. Patch names and menu labels may differ between plugin versions.
 
 <!-- m:d4327a5104 -->
+
